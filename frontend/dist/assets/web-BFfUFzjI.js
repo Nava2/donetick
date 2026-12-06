@@ -1,0 +1,1 @@
+import{W as e}from"./AuthSession-C_AdQTod.js";import"./index-96WoaK3A.js";class s extends e{constructor(){super()}async checkSendIntentReceived(){return{title:""}}finish(){}}export{s as SendIntentWeb};

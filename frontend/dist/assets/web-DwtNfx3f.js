@@ -1,0 +1,1 @@
+import{W as n}from"./AuthSession-C_AdQTod.js";import"./index-96WoaK3A.js";class i extends n{async scanDocument(t){throw this.unimplemented("Document scanning is not supported on the web.")}async getPluginVersion(){return{version:"web"}}}export{i as DocumentScannerWeb};
